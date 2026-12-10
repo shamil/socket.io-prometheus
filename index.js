@@ -121,7 +121,7 @@ function collectMetrics(io) {
       eventsSentTotal.labels(event).inc();
     });
 
-    // Recieved events
+    // Received events
     beforeHook(socket, ['addListener', 'on'], (args) => {
       const event = args[0];
       const cbPos = args.length - 1;
